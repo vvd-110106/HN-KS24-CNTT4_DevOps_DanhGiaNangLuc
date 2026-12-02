@@ -8,3 +8,9 @@ build/
 .vscode/
 .DS_Store
 *.log
+
+# bí mật
+secrets.properties
+.env
+*.env
+!.env.example
